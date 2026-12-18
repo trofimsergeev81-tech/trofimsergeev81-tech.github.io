@@ -1,1 +1,0 @@
-# trofimsergeev81-tech.github.io
